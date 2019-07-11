@@ -9,6 +9,6 @@
 
 クラス図の描画は PlantUML の Proxy service を利用しています。
 
-![概略クラス図]("http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/juno-nishizaki/lifegame-exercise/master/ClassDiagram.plantuml")
+![概略クラス図](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/juno-nishizaki/lifegame-exercise/master/ClassDiagram.plantuml)
 
-<a href="http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/juno-nishizaki/lifegame-exercise/master/ClassDiagram.plantuml">画像へのリンク</a>
+<a href="http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/juno-nishizaki/lifegame-exercise/master/ClassDiagram.plantuml">概略クラス図の画像へのリンク</a>
